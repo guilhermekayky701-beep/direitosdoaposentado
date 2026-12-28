@@ -168,8 +168,15 @@ main.pagina>*{max-width:684px}
 .resposta p:last-child,.calc>.nota:last-child{margin-bottom:0}
 .temas a{height:100%}
 
-/* Ilustrações: só no computador (no celular nem são baixadas) */
-.lista img,.capa-img{display:none}
+/* Fotos e ilustrações */
+.foto,.capa-img{display:block;width:100%;height:auto;border-radius:16px}
+.foto{margin:0 0 20px}
+.capa-img{margin-top:24px}
+@media(max-width:999px){
+  .lista a{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:14px;align-content:start}
+  .lista img{grid-row:1/span 2;width:112px;height:84px;object-fit:cover;border-radius:12px}
+  .lista a span{grid-column:2}
+}
 @media(max-width:600px){
   .btn{width:100%;text-align:center}
 }
@@ -179,7 +186,9 @@ main.pagina>*{max-width:684px}
 @media(min-width:1000px){
   .capa .wrap{align-items:stretch}
   .capa .wrap>div{display:flex;flex-direction:column;align-items:flex-start}
-  .capa-img{display:block;width:100%;height:auto;margin-top:auto;padding-top:24px}
+  .capa-img{margin-top:auto}
+  .capa .btn{margin-bottom:24px}
+  .calc .btn{margin-bottom:0}
   .com-lateral .read{max-width:none}
   .com-lateral main.read>p,.com-lateral main.read>ul,.com-lateral main.read>ol{max-width:684px}
   .temas{grid-template-columns:repeat(3,minmax(0,1fr))}

@@ -36,7 +36,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .manchete a{text-decoration:none;color:inherit;display:block}
 .manchete h1{font-size:36px;margin-bottom:10px}
 .manchete a:hover h1,.nota-l a:hover .tit,.dest a:hover .tit{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
-.foto{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--fundo)}
+.foto{width:100%;height:auto;aspect-ratio:5/3;object-fit:cover;background:var(--fundo)}
 .manchete .foto{margin:0 -18px 14px;width:calc(100% + 36px);max-width:none}
 .linhafina{color:var(--cinza);margin:0}
 .ganchos{margin:14px 0 0;padding:0 0 0 1.1em}
@@ -144,7 +144,7 @@ figure{margin:0 0 20px}figcaption{font-size:15px;color:var(--cinza);padding-top:
 @media(prefers-reduced-motion:reduce){.barra{transition:none}}
 
 /* Institucionais e formulário */
-.inst{max-width:760px;padding-top:26px}.inst h1{font-size:38px;margin-bottom:16px}.inst h2{font-size:27px;margin:28px 0 8px}
+.inst{max-width:760px;padding-top:26px}.inst>.foto{margin-bottom:20px}.inst h1{font-size:38px;margin-bottom:16px}.inst h2{font-size:27px;margin:28px 0 8px}
 .inst form{background:var(--fundo);padding:20px}.inst form h2{margin-top:0}
 .inst label{display:block;font-weight:700;margin:14px 0 5px}
 .inst input,.inst textarea{width:100%;font:inherit;padding:12px 14px;border:2px solid #8d837c;border-radius:4px;background:#fff}
