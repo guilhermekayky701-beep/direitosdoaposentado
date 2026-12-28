@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direitos do Aposentado: INSS e aposentadoria explicados de um jeito simples</title>
+<meta name="description" content="Guias simples sobre aposentadoria, benefícios e pagamentos. Site independente, sem ligação com o INSS.">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://direitosdoaposentado.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Direitos do Aposentado">
+<meta property="og:title" content="Direitos do Aposentado">
+<meta property="og:description" content="Guias simples sobre aposentadoria, benefícios e pagamentos. Site independente, sem ligação com o INSS.">
+<meta property="og:url" content="https://direitosdoaposentado.vercel.app/">
+<meta property="og:image" content="https://direitosdoaposentado.vercel.app/compartilhar.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<!-- GOOGLE ANALYTICS (GA4): cole aqui o código do gtag.js com o seu ID de medição -->
+<!-- META PIXEL: cole aqui o código base do Pixel com o seu ID -->
+<!-- GOOGLE ADSENSE: cole aqui o script do AdSense com o seu ID de editor (ca-pub-...) -->
+</head>
+<body>
+<div class="aviso"><div class="wrap"><strong>Site independente.</strong> Não somos o INSS nem órgão do governo e não damos consulta jurídica. Pedidos e consultas oficiais só pelo Meu INSS ou pelo telefone 135. <a href="aviso-legal.html">Saiba mais</a></div></div>
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="index.html"><svg class="simbolo" viewBox="57 57 800 932" width="48" height="56" aria-hidden="true"><path class="s1" fill-rule="evenodd" d="M174 175H624Q668 175 703 197L836 291Q864 314 836 337L703 433Q668 455 624 455H174Q121 455 121 402V228Q121 175 174 175ZM324 314L382 255L436 304L539 214L595 270L436 419Z"/><path class="s2" d="M404 129V116A53.5 54 0 0 1 511 116V129ZM404 841H511V929A53.5 54 0 0 1 404 929ZM740 514H290Q246 514 211 536L78 630Q50 653 78 676L211 772Q246 794 290 794H740Q793 794 793 741V567Q793 514 740 514Z"/></svg><span>Direitos do <br>Aposentado</span></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="index.html#temas">Temas</a>
+      <a href="index.html#artigos">Artigos</a>
+      <a href="index.html#calculadora">Calculadora</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="capa">
+    <div class="wrap">
+      <div>
+        <h1>Seus direitos na aposentadoria, explicados de um jeito simples</h1>
+        <p class="sub">Guias curtos sobre aposentadoria, benefícios e pagamentos, com a resposta logo no começo.</p>
+        <a class="btn" href="artigo-aposentadoria-por-idade.html">Ler: regras da aposentadoria por idade</a>
+        <img class="capa-img" src="img/capa.svg" alt="" width="480" height="200" loading="lazy">
+      </div>
+
+      <form class="calc" id="calculadora" novalidate aria-labelledby="calc-titulo">
+        <h2 id="calc-titulo">Quanto falta para eu me aposentar?</h2>
+        <label for="sexo">Você é</label>
+        <select id="sexo">
+          <option value="m">Mulher</option>
+          <option value="h">Homem</option>
+        </select>
+        <label for="idade">Sua idade hoje</label>
+        <input id="idade" type="number" inputmode="numeric" min="16" max="100" placeholder="Ex.: 58">
+        <label for="contrib">Anos que já contribuiu para o INSS</label>
+        <input id="contrib" type="number" inputmode="numeric" min="0" max="60" placeholder="Ex.: 12">
+        <label class="check" id="linha-antes" for="antes" hidden><input id="antes" type="checkbox"> <span>Já contribuía para o INSS antes de 13 de novembro de 2019</span></label>
+        <button class="btn" type="submit">Calcular</button>
+        <div class="resultado" id="resultado" aria-live="polite"></div>
+        <p class="nota">Simulação da aposentadoria por idade de quem trabalha na cidade, só para ter uma ideia. Não vale para regras de transição, trabalho rural, professor ou pessoa com deficiência. O tempo exato aparece no seu extrato (CNIS), dentro do Meu INSS.</p>
+      </form>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="anuncio"><div class="slot">Espaço de anúncio (topo)</div></div>
+  </div>
+
+  <section class="bloco" id="temas">
+    <div class="wrap">
+      <h2>Escolha um tema</h2>
+      <div class="temas">
+        <a href="artigo-aposentadoria-por-idade.html">Aposentadoria<small>Idade mínima, tempo e valor</small></a>
+        <a href="prova-de-vida-inss.html">Prova de vida<small>Como o INSS confirma e o que fazer</small></a>
+        <a href="calendario-pagamento-inss-2027.html">Pagamentos<small>Calendário, 13º e extrato</small></a>
+        <a href="desconto-indevido-beneficio.html">Descontos e golpes<small>Confira se tiraram dinheiro seu</small></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap so-desktop">
+    <div class="anuncio"><div class="slot">Espaço de anúncio extra (só no computador)</div></div>
+  </div>
+
+  <section class="bloco" id="artigos">
+    <div class="wrap com-lateral">
+     <div class="read">
+      <h2>Artigos</h2>
+      <ul class="lista">
+        <li><a href="artigo-aposentadoria-por-idade.html"><img src="img/aposentadoria.svg" alt="" width="320" height="160" loading="lazy">Aposentadoria por idade: idade mínima e tempo de contribuição<span>Regras para mulheres e homens, em 4 minutos</span></a></li>
+        <li><a href="calendario-pagamento-inss-2027.html"><img src="img/calendario.svg" alt="" width="320" height="160" loading="lazy">Calendário de pagamento do INSS de 2027<span>Datas pelo final do número do benefício</span></a></li>
+        <li><a href="prova-de-vida-inss.html"><img src="img/prova-de-vida.svg" alt="" width="320" height="160" loading="lazy">Prova de vida do INSS sem sair de casa<span>Como o INSS confirma sozinho e o que fazer se não confirmar</span></a></li>
+        <li><a href="desconto-indevido-beneficio.html"><img src="img/desconto.svg" alt="" width="320" height="160" loading="lazy">Desconto de associação no benefício é proibido: o que fazer<span>O que diz a lei de 2026 e como conferir o extrato</span></a></li>
+      </ul>
+      <div class="anuncio"><div class="slot">Espaço de anúncio (meio da página)</div></div>
+      <ul class="lista">
+        <li><a href="13-salario-aposentados-2027.html"><img src="img/decimo-terceiro.svg" alt="" width="320" height="160" loading="lazy">13º dos aposentados em 2027: o que já se sabe<span>Datas ainda não divulgadas e como foi em 2026</span></a></li>
+        <li><a href="extrato-de-pagamento-meu-inss.html"><img src="img/extrato.svg" alt="" width="320" height="160" loading="lazy">Como ver o extrato de pagamento no Meu INSS<span>Valor do mês, descontos e data do depósito</span></a></li>
+      </ul>
+     </div>
+     <aside class="lateral so-desktop"><div class="anuncio"><div class="slot alto">Anúncio lateral (só no computador)</div></div></aside>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap cols">
+    <div><strong>Direitos do Aposentado</strong><br>Site informativo e independente. Não temos ligação com o INSS, a Previdência Social ou qualquer órgão do governo.</div>
+    <div>Nenhum conteúdo aqui é consulta jurídica. Para pedir benefícios, use o Meu INSS ou ligue 135.</div>
+    <div><a href="sobre.html">Quem somos</a><br><a href="contato.html">Contato</a><br><a href="privacidade.html">Política de privacidade</a><br><a href="aviso-legal.html">Aviso legal</a></div>
+  </div>
+</footer>
+<script src="calculadora.js"></script>
+</body>
+</html>
