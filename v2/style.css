@@ -196,3 +196,5 @@ figure{margin:0 0 20px}figcaption{font-size:15px;color:var(--cinza);padding-top:
   .com-barra .rod{padding-bottom:40px}
 }
 .inst a{overflow-wrap:anywhere}
+.pub.topo-ad{margin:10px 0 0}.topo-ad+.manchete{padding-top:18px}
+.manchete+.corpo{margin-top:0}
