@@ -182,14 +182,14 @@ main.pagina>*{max-width:684px}
   .capa-img{display:block;width:100%;height:auto;margin-top:auto;padding-top:24px}
   .com-lateral .read{max-width:none}
   .com-lateral main.read>p,.com-lateral main.read>ul,.com-lateral main.read>ol{max-width:684px}
-  .temas{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-  .relacionados .lista{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:24px}
+  .temas{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .relacionados .lista{margin-bottom:24px}
   .lista li{border:2px solid var(--line);border-radius:16px;overflow:hidden}
   .lista li:hover{border-color:var(--main)}
   .lista a{height:100%;padding:0 18px 18px;line-height:1.35}
   .lista a span{margin-top:6px}
   .lista img{display:block;width:calc(100% + 36px);max-width:none;height:auto;margin:0 -18px 14px}
-  .relacionados .lista a{font-size:19px}
+  .lista a{font-size:19px}
   .lateral .anuncio{margin-top:28px}
 }
